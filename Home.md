@@ -16,19 +16,19 @@ There are 5 main navigation button which are:
 - Gantry Control
 - Monitoring
   
-## Layer Configurator Page - [🚀](LayerConfigurator/LayerConfigurator.md)
+## Layer Configurator Page - [🚀](wiki/Layer-Configurator)
 ![Layout_Editor](https://github.com/BuDinamo/HMI-GantryPalletizerBeckhoff/assets/117176956/141b19f3-b66b-45e3-85de-049c33b8b3f7)
 Layer Configurator serve the purpose of a highly customizable Box arrangement on top of the Pallet. User may choose to arrange the box as they wish by using all the tools provided in this page.
 
-## Pallet Configurator Page - [🚀](PalletConfigurator/PalletConfigurator.md)
+## Pallet Configurator Page - [🚀](wiki/Pallet-Configurator)
 ![Preset_Editor](https://github.com/BuDinamo/HMI-GantryPalletizerBeckhoff/assets/117176956/0f5ce9e3-dc16-46ae-9161-c72868c35e68)
 Pallet Configurator serve the purpose of having the ability to choose multiple variance of Layer on top of the Pallet. User may choose one or more Layer Preset saved from the Layer Configurator page to be stacked on top of the Pallet.
 
-## Gantry Control Page - [🚀](GantryControl/GantryControl.md)
+## Gantry Control Page - [🚀](wiki/Gantry-Control)
 
 This is the main control of the Gantry itself. Gantry Control serve the purpose of controlling the behavior of the machine. It has the ability to start, stop, or reset the whole Palletizing process. User may find most of their time here on this page to ensure the Palletizing proccess done correctly. There are 3 main sub-menu of this page which have their own function as well
 ### Main Menu - [🚀](GantryControl/MainMenu.md)
 This is the first menu on Gantry Control page. As the name suggest, it consist of all the control to 
 ### Jog Menu - [🚀](GantryControl/JogMenu.md)
 ### Log Menu - [🚀](GantryControl/LogMenu.md)
-## Monitoring Page - [🚀](Monitoring/Monitoring.md)
+## Monitoring Page - [🚀](wiki/Monitoring-Page)
